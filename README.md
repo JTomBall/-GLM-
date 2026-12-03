@@ -1,5 +1,21 @@
 # 大肥鱼（本地版）
 
-Windows 桌面宠物，Live2D 模型，独立运行（但需联网），聊天走自备模型服务。
+Windows 桌面宠物（Live2D 模型），纯本地智谱 GLM 直连，**完全不依赖 DSH**，独立运行（需联网）。
 
-安装包请到 [Releases](https://github.com/JTomBall/-GLM-/releases) 下载。
+## 主要特性
+
+- **纯本地 GLM 对话**：直连智谱 `glm-4.5-flash` 流式输出，高峰遇到 429/503 限流自动降级 `glm-4-flash-250414` → `glm-4-flash`，恢复后自动切回；设置页支持「测试连接」与「清空记忆」。
+- **本地情绪与主动陪伴**：内置纯本地 6 轴情绪引擎（`glm_emotion.js` + 情绪仪表盘）与主动陪伴调度（`glm_companion.js`，含看屏权限与每日配额控制）。
+- **全组件与实时时间感知**：实时感知本机日期/星期/时间/时段，打通天气、日历（含 ICS 订阅）、提醒/计时器、硬件状态监控（LibreHardwareMonitor）与按需看屏幕（GLM-4V-Flash 描述回灌主模型）。
+- **语音与表现**：内置 BreezeBlue 语音朗读（遇 429 自动重试）与口型同步；硬件加速渲染，支持帧率 / 渲染质量 / 鼠标跟随调节。
+- **增量一键更新**：日常更新仅下载约 1.5 MB 的 `fishpet-app-*.zip` 补丁包。
+
+## 下载
+
+安装包与增量补丁请到 [Releases](https://github.com/JTomBall/-GLM-/releases) 下载（最新 **v1.35**）。
+
+## 声明与素材
+
+> **非官方个人实验分支**，基于 [ygc06/fishpet-release](https://github.com/ygc06/fishpet-release) 修改，修改者 **JTomBall**。
+> 未获原作者明确授权，仅供小范围测试交流，**请勿商用或二次分发**。
+> 「大肥鱼」Live2D 角色模型、贴图与原角色形象的版权归角色原作者（神宫凉子 / 霓虹猫_NeonNeko 等），详见安装包内《素材来源与授权说明.md》。
