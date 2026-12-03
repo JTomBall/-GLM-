@@ -12,7 +12,7 @@ Windows 桌面宠物（Live2D 模型），纯本地智谱 GLM 直连，**完全�
 
 ## 下载
 
-安装包与增量补丁请到 [Releases](https://github.com/JTomBall/-GLM-/releases) 下载（最新 **v1.36**）。
+安装包与增量补丁请到 [Releases](https://github.com/JTomBall/-GLM-/releases) 下载（最新 **v1.37**）。
 
 ## 声明与素材
 
