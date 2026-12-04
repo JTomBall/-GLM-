@@ -15,6 +15,11 @@ Windows 桌面宠物（Live2D 模型），纯本地智谱 GLM 直连，**完全�
 
 安装包与增量补丁请到 [Releases](https://github.com/JTomBall/-GLM-/releases) 下载（最新 **v1.39**）。
 
+## 最新变更（v1.39 / v1.38）
+
+- **v1.39**：新增 `window.PetErrorModal` 4 档预设错误弹窗（全面接入 GLM 连接测试、Apple iCloud 日历、日历订阅源与版本更新）；新增 Apple iCloud CalDAV 双向日历与 `%APPDATA%` 加密隔离区；接入 Windows 原生系统通知；托盘新增「重启桌宠」并修复隐藏再呼出任务栏重现问题；卸载支持选择保留或清除个人数据。
+- **v1.38**：新增系统托盘图标与快捷抽屉菜单；修复语音状态自动恢复与 429/5xx 原音源重试；优化 30 分钟未聚焦桌宠时的静默看屏触发逻辑。
+
 ## 声明与素材
 
 > **非官方个人实验分支**，基于 [ygc06/fishpet-release](https://github.com/ygc06/fishpet-release) 修改，修改者 **JTomBall**。
